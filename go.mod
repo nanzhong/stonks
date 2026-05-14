@@ -1,10 +1,17 @@
 module github.com/nanzhong/stonks
 
-go 1.16
+go 1.25
 
 require (
 	github.com/piquette/finance-go v1.0.0
+	github.com/slack-go/slack v0.23.1
+	github.com/stretchr/testify v1.11.1
+)
+
+require (
+	github.com/davecgh/go-spew v1.1.1 // indirect
+	github.com/gorilla/websocket v1.5.3 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/shopspring/decimal v1.2.0 // indirect
-	github.com/slack-go/slack v0.9.5
-	github.com/stretchr/testify v1.7.0
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
